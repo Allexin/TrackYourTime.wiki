@@ -11,6 +11,7 @@
 -Add all Qt libraries into checksystem([Issue 12](https://github.com/Allexin/TrackYourTime/issues/12))  
 -Remove double menu action([Issue 6](https://github.com/Allexin/TrackYourTime/issues/6))  
 -Fix layouts([Issue 8](https://github.com/Allexin/TrackYourTime/issues/8))  
+-Add application info in popup notification if app uncategorized  
 
 # Need help  
 I have no idea how to handle next issues:  
