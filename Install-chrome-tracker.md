@@ -1,3 +1,4 @@
+[Установка трэкера в Chrome]
 Chrome tracker - TrackYourTime Chrome Extensions which allow collect more detailed information about your activity in chrome browser.  
 It's impossible to install this extensions from chrome extensions web store, because published extensions has limitations which ruin this extension functions. maybe later we fix it. But for now you can install this extension only manually.  
 
