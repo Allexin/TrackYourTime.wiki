@@ -1,4 +1,4 @@
-[Install chrome tracker](https://github.com/Allexin/TrackYourTime/wiki/Install-chrome-tracker)([en](https://github.com/Allexin/TrackYourTime/wiki/Install-chrome-tracker)|[ru](https://github.com/Allexin/TrackYourTime/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%82%D1%80%D1%8D%D0%BA%D0%B5%D1%80%D0%B0-%D0%B2-Chrome))  
+#[Install chrome tracker](./Install-chrome-tracker)([en](./Install-chrome-tracker)|[ru](./%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%82%D1%80%D1%8D%D0%BA%D0%B5%D1%80%D0%B0-%D0%B2-Chrome))  
 Chrome tracker - TrackYourTime Chrome Extensions which allow collect more detailed information about your activity in chrome browser.  
 It's impossible to install this extensions from chrome extensions web store, because published extensions has limitations which ruin this extension functions. maybe later we fix it. But for now you can install this extension only manually.  
 
