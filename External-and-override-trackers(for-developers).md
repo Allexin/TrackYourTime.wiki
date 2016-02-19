@@ -14,7 +14,7 @@ There are two types of external trackers:
 
 #Additional info trackers:  
 This type of trackers collect more detailed information about activity inside app. Like browser. This additional information not override information collected by App, but clarify it.  
-Message format:PREFIX=TYTET&VERSION=1&APP_1=<APP_NAME>&APP_2=<APPNAME>&APP_N=<APPNAME>&STATE=<APPSTATE>  
+Message format:PREFIX=TYTET&VERSION=1&APP_1=[APP_NAME]&APP_2=<APPNAME>&APP_N=<APPNAME>&STATE=<APPSTATE>  
 PREFIX=TYTET - type of tracker TYTET(TrackYourTime External Tracker)  
 VERSION=1 - set protocol version for resolve future changes  
 APP_1,...,APP_N - list of applications with detailed info. e.g. for chrome browser this will be chrome.exe(windows file name), google-chrome(linux class name), Google-chrome-stable(mac os x file name)  
