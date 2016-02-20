@@ -28,10 +28,11 @@ If current app is not one of APP_1,..,APP_N - then STATE will be ignored while u
 This type of trackers do not send additional info. Override tracker totally disable main App info collecting.
 In fact when override info received - app check if it more fresh then local info - use if otherwise use local info.
 Typically override trackers is low level feature and no need to use it. Really, DO NOT USE OVERRIDE TRACKERS!  
-Message format:PREFIX=TYTOT&VERSION=1&APP_FILENAME=[FILENAME]&APP_STATE=[STATE]&USER_INACTIVE_TIME=[TIME_IN_SECONDS]
+Message format:PREFIX=TYTOT&VERSION=1&APP_FILENAME=[FILENAME]&APP_STATE=[STATE]&USER_INACTIVE_TIME=[TIME_IN_SECONDS]&USER_NAME=[OS_USER_NAME]
 
 PREFIX=TYTOT - type of tracker TYTOT(TrackYourTime Override Tracker)  
 VERSION=1 - set protocol version for resolve future changes  
 APP_FILE_NAME=[FILENAME] - file name or class. or any other uniq info which identify current activity  
 APP_STATE=[STATE] - additional info about activity. e.g. site domain for browser, or user name for skype. optional parameter. do not set it if no additional info available.  
 USER_INACTIVE_TIME=[TIME_IN_SECONDS] - time from last user interaction. App use this time to select actual source of information.  
+USER_NAME=[OS_USER_NAME] - current user name in system
