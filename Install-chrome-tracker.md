@@ -8,7 +8,9 @@ Installations steps:
 3. Set checkbox "Developer mode"  
 4. Click on "Load unpacked extensions..."  
 5. Locate TrackYourTime folder in your system  
-6. Select folder "data/app_predef/chrome_extension"  
+6. Select folder "data/app_predef/chrome_extension"*  
 
 That's it. Now TrackYourTime will collect information about visited sites.  
 **Remember! If you set checkbox "Allow in incognito" -  TrackYourTime save all visited sites even if you in incognito mode! Do not set this checkbox!**
+
+* In case of  Mac OS X folder data located inside bundle and extension can;t be loaded directly from bundle. You need to open Applications folder in Finder, find TrackYourTime.app, click right mouse button and select "Show Package Content", go to "Content/MacOS/data/app_predef" and copy folder "chrome_extension" in any location outside bundle. After that use installation instruction as normal to load extension from this folder.  
