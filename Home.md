@@ -3,6 +3,7 @@
 ### Next version
 -Hide application if not used in profile  
 -Check if new version available  
+-Add "backup" action in schedule
 
 ### 0.9.2 Done  
 -Add linux 32 binaries([Issue 37](https://github.com/Allexin/TrackYourTime/issues/37))  
