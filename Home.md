@@ -5,6 +5,7 @@
 -Check if new version available  
 -Add "backup" action in schedule  
 -Change notification window background color  
+-Firefox browser extension
 
 ### 0.9.2 Done  
 -Add linux 32 binaries([Issue 37](https://github.com/Allexin/TrackYourTime/issues/37))  
