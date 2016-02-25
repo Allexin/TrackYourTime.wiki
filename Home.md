@@ -8,7 +8,7 @@
 * Add "backup" action in schedule  
 * Change notification window background color  
 * Firefox browser extension  
-* Fix non ascii titles and app names in Windows  
+* Fix unicode titles and app names in Windows  
 
 ### 0.9.2 Done  
 * Add linux 32 binaries([Issue 37](https://github.com/Allexin/TrackYourTime/issues/37))  
