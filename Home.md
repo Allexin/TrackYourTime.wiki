@@ -1,3 +1,5 @@
+#[User Manual](./User-Manual)([en](./User-Manual)|[ru](./Руководство-пользователя)) 
+
 # Roadmap:
 
 ### 0.9.2.1 Done
