@@ -1,6 +1,6 @@
 How to use:  
 You can create OS specific config:  
-settings_<OSName>.conf  
+settings_< OSName >.conf  
 If OS specific config not exists, app use default config:  
 settings.conf  
 if default config not exists - app use system specific config(e.g. registry in windows)  
